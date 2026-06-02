@@ -1,0 +1,18 @@
+{
+  "name": "LBO / Buyout Scorecard",
+  "maxScore": 5,
+  "categories": [
+    { "key": "cashflow", "label": "Cash Flow Stability", "weight": 25, "description": "Recurring, predictable FCF to service debt." },
+    { "key": "marketPosition", "label": "Market Position", "weight": 20, "description": "Share, pricing power, defensibility." },
+    { "key": "growth", "label": "Growth & Margin Levers", "weight": 15, "description": "Organic growth, margin expansion, bolt-ons." },
+    { "key": "management", "label": "Management Team", "weight": 15, "description": "Quality and alignment of the operating team." },
+    { "key": "leverageCapacity", "label": "Leverage Capacity", "weight": 15, "description": "Headroom under realistic covenants." },
+    { "key": "exit", "label": "Exit Optionality", "weight": 10, "description": "Strategic / sponsor / IPO paths." }
+  ],
+  "bands": [
+    { "min": 80, "label": "INVEST — proceed to IC" },
+    { "min": 65, "label": "DILIGENCE — deepen the model" },
+    { "min": 45, "label": "TRACK — monitor / re-price" },
+    { "min": 0, "label": "PASS" }
+  ]
+}

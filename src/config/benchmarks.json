@@ -1,0 +1,16 @@
+{
+  "_note": "Static, curated benchmark thresholds used to generate deterministic flags in memos. Values are illustrative venture rules-of-thumb and should be refreshed from public ecosystem reports. No live data / no AI.",
+  "vc": {
+    "ltvCacRatio": { "good": 3.0, "warn": 1.0, "unit": "x", "label": "LTV / CAC" },
+    "paybackMonths": { "good": 12, "warn": 18, "unit": "months", "label": "CAC payback", "lowerIsBetter": true },
+    "burnMultiple": { "good": 1.0, "warn": 2.0, "unit": "x", "label": "Burn multiple", "lowerIsBetter": true },
+    "runwayMonths": { "good": 18, "warn": 12, "unit": "months", "label": "Runway" },
+    "grossMarginPct": { "good": 0.7, "warn": 0.5, "unit": "%", "label": "Gross margin" },
+    "annualChurnPct": { "good": 0.1, "warn": 0.2, "unit": "%", "label": "Annual churn", "lowerIsBetter": true }
+  },
+  "lbo": {
+    "irr": { "good": 0.2, "warn": 0.12, "unit": "%", "label": "Equity IRR" },
+    "moic": { "good": 2.5, "warn": 1.5, "unit": "x", "label": "MOIC" },
+    "leverage": { "good": 5.0, "warn": 7.0, "unit": "x", "label": "Entry leverage", "lowerIsBetter": true }
+  }
+}

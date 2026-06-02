@@ -1,0 +1,19 @@
+{
+  "name": "VC / Early-Stage Scorecard",
+  "maxScore": 5,
+  "categories": [
+    { "key": "team", "label": "Team & Founders", "weight": 25, "description": "Founder-market fit, prior outcomes, ability to recruit." },
+    { "key": "market", "label": "Market Size & Timing", "weight": 20, "description": "TAM, growth, why-now." },
+    { "key": "product", "label": "Product & Technology", "weight": 15, "description": "Differentiation, defensibility beyond a thin wrapper." },
+    { "key": "traction", "label": "Traction & Momentum", "weight": 15, "description": "Revenue growth, retention, pipeline." },
+    { "key": "moat", "label": "Moat & Competition", "weight": 10, "description": "Network effects, data, switching costs." },
+    { "key": "businessModel", "label": "Business Model & Unit Economics", "weight": 10, "description": "LTV/CAC, margins, path to scale." },
+    { "key": "terms", "label": "Deal Terms", "weight": 5, "description": "Valuation, ownership achievable, structure." }
+  ],
+  "bands": [
+    { "min": 80, "label": "INVEST — high conviction" },
+    { "min": 65, "label": "DILIGENCE — pursue actively" },
+    { "min": 45, "label": "TRACK — revisit on milestones" },
+    { "min": 0, "label": "PASS" }
+  ]
+}
